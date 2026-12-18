@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.11"
-  version: "0.1.2"
+  version: "0.2.0"
 
 package:
   name: lume-bmad
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/lume-bmad/lume_bmad-${{ version }}.tar.gz
-  sha256: 9c75571ca3e84eaad8d94f15b859ccd540f5aefd9735b6cb6dc6c7b1aa8ee5ec
+  sha256: 6fb7fd869d1d327175866c26ec924bb7fb8822b1e578b507777a7e66f8a3abb7
 
 build:
   number: 0
